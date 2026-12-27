@@ -1,0 +1,6 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Dub Studio",
+  "outputfilename": "DubStudio",
+  "info": { "productName": "Dub Studio", "companyName": "Dub Studio", "productVersion": "1.0.0" }
+}

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Dub Studio</title>
+<style>
+body{margin:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#0d0d1a;color:#f1f1f8;font:15px "Segoe UI",sans-serif}
+#s{width:32px;height:32px;border:3px solid #2e2e48;border-top-color:#8b6cff;border-radius:50%;animation:r 1s linear infinite}
+@keyframes r{to{transform:rotate(1turn)}}
+#m{max-width:85vw;max-height:70vh;overflow:auto;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div id="s"></div><div id="m">Đang khởi động Dub Studio…</div>
+<script>function fail(t){document.getElementById('s').remove();document.getElementById('m').textContent=t}</script>
+</body>
+</html>

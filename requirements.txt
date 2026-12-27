@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+yt-dlp[default]
+faster-whisper
+nvidia-cublas-cu12; sys_platform == "win32"
+nvidia-cudnn-cu12>=9,<10; sys_platform == "win32"
+deep-translator
+edge-tts
+anthropic
+numpy
+onnxruntime
+pytest
+httpx
+huggingface_hub
+tokenizers
+piper-tts
+vieneu==3.8.7
